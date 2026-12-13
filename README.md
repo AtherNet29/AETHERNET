@@ -16,7 +16,7 @@ If you are from Indonesia and your approval is still pending, contact me at http
     <img src="Youtube_logo.png" alt="Scheme" width="200"/>
 </a>
 <br>
-Youtube : https://www.youtube.com/channel/UCpObidygxjgvrhPlzF5-YTg
+Youtube : https:
 <br>
 
 <br>
