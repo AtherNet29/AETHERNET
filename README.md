@@ -11,7 +11,7 @@ Please join the new AETHERNET group on Telegram by clicking the link below<br>
 ‎For now, the group can only be joined by users coming from Indonesia. Sorry if your approval is not approved.<br>
 ‎If you are from Indonesia and your approval is still pending, contact me at https://t.me/AtherNet29.
 ‎<br><br>
-
+<ahref=
     <img src="Youtube_logo.png" alt="Scheme" width="200"/>
 </a>
 <br>
