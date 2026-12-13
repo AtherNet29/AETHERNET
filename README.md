@@ -10,7 +10,7 @@ Please join the new NETHERCAP group on Telegram by clicking the link below<br>
 https://t.me/+om7-he10CuVmZDJl
 <br>
 For now, the group can only be joined by users coming from Indonesia. Sorry if your approval is not approved.<br>
-If you are from Indonesia and your approval is still pending, contact me at https://github.com/AtherNet29. 
+If you are from Indonesia and your approval is still pending, contact me at t.me/AtherNet29. 
 <br><br>
 <a href=>
     <img src="Youtube_logo.png" alt="Scheme" width="200"/>
