@@ -3,7 +3,7 @@ A full-featured Wi-Fi penetration and social engineering tool for ESP8266, ESP-3
 https://github.com/AtherNet29<br>
 
 <a href=https://t.me/AtherNet29>
-    <img src="images/icon_telegram.jpg" alt="Scheme" width="200"/>
+    <img src="icon_telegram.jpg" alt="Scheme" width="200"/>
 </a>
 <br>
 Please join the new NETHERCAP group on Telegram by clicking the link below<br>
@@ -21,7 +21,7 @@ Youtube : https://www.youtube.com/channel/UCpObidygxjgvrhPlzF5-YTg
 
 <br>
 <a href=https://wa.me/6283141852690>
-    <img src="images/icon_whatsapp.png" alt="Scheme" width="200"/>
+    <img src="icon_whatsapp.png" alt="Scheme" width="200"/>
 </a>
 <br>
 Whatsapp : +6283141852690
