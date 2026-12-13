@@ -5,6 +5,7 @@ https://github.com/AtherNet29<br>
 <a href=https://t.me/AtherNet29>
     <img src="icon_telegram.jpg" alt="Scheme" width="200"/>
 </a>
+‎<br>
 Please join the new AETHERNET group on Telegram by clicking the link below<br>
 ‎https://t.me/ATHERNET_assist_bot
 ‎<br>
@@ -15,7 +16,7 @@ Please join the new AETHERNET group on Telegram by clicking the link below<br>
     <img src="Youtube_logo.png" alt="Scheme" width="200"/>
 </a>
 <br>
-Youtube : https://www.youtube.com/channel/UCpObidygxjgvrhPlzF5-YTg>
+Youtube : https:>
 <br>
 
 <br>
