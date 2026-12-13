@@ -24,17 +24,17 @@ Youtube : https://www.youtube.com/channel/UCpObidygxjgvrhPlzF5-YTg
     <img src="images/icon_whatsapp.png" alt="Scheme" width="200"/>
 </a>
 <br>
-Whatsapp : +083141852690
+Whatsapp : +6283141852690
 <br>
 
 
 # 5 GHz Deauther
 5 GHz deauther for BW16 RTL8720dn is available, now suppports Evil-Twin!:
-https://github.com/Cancro29/NETHERCAP/releases/tag/V.2.2.0-bw16
+https://github.com/AtherNet29/Esp8266-Deauther-2.4-Ghz-Jammer-Bluetooth
 
 # Download
 ## ESP8266
-https://github.com/Cancro29/NETHERCAP/releases/tag/V.4.0.0-esp8266
+https://github.com/AtherNet29/Esp8266-Deauther-2.4-Ghz-Jammer-Bluetooth
 
 ## About this Project
 This firmware is a heavily-modified version of M1z23R's ESP8266-EvilTwin v2 with Spacehuhn's Deauther CSS.
