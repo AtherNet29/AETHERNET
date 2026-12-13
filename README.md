@@ -7,7 +7,7 @@ https://github.com/AtherNet29<br>
 </a>
 ‎<br>
 Please join the new AETHERNET group on Telegram by clicking the link below<br>
-https://t.me/+om7-he10CuVmZDJl
+https://t.me/+om7-he10CuVmZDJl or t.me/AtherNet29
 ‎<br>
 <a href=https://wa.me/6283141852690>
     <img src="icon_whatsapp.png" alt="Scheme" width="200"/>
