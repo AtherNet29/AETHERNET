@@ -30,7 +30,7 @@ Whatsapp : +6283141852690
 
 # 5 GHz Deauther
 5 GHz deauther for BW16 RTL8720dn is available, now suppports Evil-Twin!:
-https://github.com/AtherNet29/Esp8266-Deauther-2.4-Ghz-Jammer-Bluetooth
+https://github.com/AtherNet29/BW-16-RTL8720DN-DEAUTHER-EVILTWIN-NRF24
 
 # Download
 ## ESP8266
@@ -41,7 +41,7 @@ This firmware is a heavily-modified version of M1z23R's ESP8266-EvilTwin v2 with
 It supports both ESP8266 and ESP-32. For now, it supports English,Indonesian, and custom language.
 
 ## Password
-The default password for "NETHERCAP" is "deauther".
+The default password for "AETHERNET" is "deauther".
 ## Pin and Control Scheme
 ![Scheme](images/Quickguide.jpg)
 ![Scheme](images/Quickguide2.jpg)
