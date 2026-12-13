@@ -13,7 +13,7 @@ For now, the group can only be joined by users coming from Indonesia. Sorry if y
 If you are from Indonesia and your approval is still pending, contact me at https://github.com/AtherNet29. 
 <br><br>
 <a href=https://www.youtube.com/channel/UCpObidygxjgvrhPlzF5-YTg>
-    <img src="images/Youtube_logo.png" alt="Scheme" width="200"/>
+    <img src="Youtube_logo.png" alt="Scheme" width="200"/>
 </a>
 <br>
 Youtube : https://www.youtube.com/channel/UCpObidygxjgvrhPlzF5-YTg
