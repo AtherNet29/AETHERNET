@@ -7,7 +7,7 @@ https://github.com/AtherNet29<br>
 </a>
 ‎<br>
 Please join the new AETHERNET group on Telegram by clicking the link below<br>
-‎https://t.me/ATHERNET_assist_bot
+‎https://t.me/ATHERNET29_assist_bot
 ‎<br>
 ‎For now, the group can only be joined by users coming from Indonesia. Sorry if your approval is not approved.<br>
 ‎If you are from Indonesia and your approval is still pending, contact me at https://t.me/AtherNet29.
