@@ -12,7 +12,7 @@ https://t.me/+om7-he10CuVmZDJl
 For now, the group can only be joined by users coming from Indonesia. Sorry if your approval is not approved.<br>
 If you are from Indonesia and your approval is still pending, contact me at https://github.com/AtherNet29. 
 <br><br>
-<a href=https://www.youtube.com/channel/UCpObidygxjgvrhPlzF5-YTg>
+<a href=>
     <img src="Youtube_logo.png" alt="Scheme" width="200"/>
 </a>
 <br>
@@ -43,7 +43,7 @@ It supports both ESP8266 and ESP-32. For now, it supports English,Indonesian, an
 ## Password
 The default password for "AETHERNET" is "deauther".
 ## Pin and Control Scheme
-![Scheme](images/Quickguide.jpg)
-![Scheme](images/Quickguide2.jpg)
+![Scheme](Quickguide.jpg)
+![Scheme](Quickguide2.jpg)
 
 .
