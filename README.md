@@ -43,7 +43,7 @@ It supports both ESP8266 and ESP-32. For now, it supports English,Indonesian, an
 ## Password
 The default password for "AETHERNET" is "deauther".
 ## Pin and Control Scheme
-![Scheme](Quickguide.jpg)
-![Scheme](Quickguide2.jpg)
+![Scheme](Skema_Esp8266.jpg)
+![Scheme](Skema_Bw16.jpg)
 
 .
